@@ -1,6 +1,12 @@
-# UtoAegis
+# UtoAegis: explainable risk scoring
 
 Copyright © 2026 Francisco Jaimes. All rights reserved.
+
+> **This is milestone 17 of UtoAegis**, kept as it was when file risk scoring was
+> finished. It scores a file from its structure and explains each point; start with
+> [`docs/explainable-risk-scoring.md`](docs/explainable-risk-scoring.md). The next
+> milestone, [behavioral detection](https://github.com/Utopias187/UtoAegis-Behavioral-Detection),
+> contains everything here and adds live behavior monitoring.
 
 UtoAegis is an incrementally developed Windows endpoint-security product. It
 currently combines safe SHA-256 hashing, a versioned local reputation database,
